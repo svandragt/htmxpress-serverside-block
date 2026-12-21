@@ -19,7 +19,7 @@
 	"devDependencies": {
 		"@wordpress/block-editor": "^20.3.1",
 		"@wordpress/blocks": "^17.4.1",
-		"@wordpress/scripts": "^37.3.0",
+		"@wordpress/scripts": "^38.0.1",
 		"@wordpress/server-side-render": "^7.4.1",
 		"jsdom": "^31.3.0",
 		"react": "^19.3.1",
